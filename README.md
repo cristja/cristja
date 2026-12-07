@@ -1,9 +1,10 @@
 ### Hola, soy Cristian 👋 · Hi, I'm Cristian
 
 **Desarrollador Full Stack** en Medellín, Colombia. Construyo aplicaciones web de punta a punta, de la base de datos a la interfaz.
+
 **Full Stack Developer** from Medellín, Colombia. I build web apps end to end, from the database to the interface.
 
-🖼️ **Portafolio / Portfolio:** [cristja.github.io/Portafolio-Personal](https://cristja.github.io/Portafolio-Personal/)
+🖼️ **Portafolio / Portfolio:** [cristja.github.io/Portafolio-Personal](https://cristja.github.io/Portafolio-Personal/)  
 📫 **Contacto / Contact:** cristianjaramillo179@gmail.com
 
 ---
